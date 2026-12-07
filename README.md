@@ -1,4 +1,4 @@
-# [Your Name] · Professional Portfolio
+# Lenny barria · Professional Portfolio
 
 My professional digital portfolio for **The Fifth Star** (Seniors 2026, Programa ¡Supérate!).
 
